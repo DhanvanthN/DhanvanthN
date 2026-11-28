@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-labelledby="title">
+  <title id="title">N Dhanvanth</title>
+  <defs>
+    <style type="text/css"><![CDATA[
+      .name {
+        fill: #202124;
+        font-family: "Lucida Calligraphy", "Apple Chancery", "URW Chancery L", "Brush Script MT", cursive;
+        font-size: 118px;
+        font-weight: normal;
+        font-style: italic;
+        letter-spacing: 0.04em;
+      }
+      .accent {
+        fill: #5C2D91;
+      }
+      @media (prefers-color-scheme: dark) {
+        .name { fill: #FFFFFF; }
+      }
+    ]]></style>
+  </defs>
+  <rect class="accent" x="0" y="38" width="64" height="3" />
+  <text class="name" x="0" y="170">N Dhanvanth</text>
+</svg>
