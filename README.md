@@ -58,6 +58,15 @@ ESP32-based multi-zone laser intrusion detection with SMS alerts, RTC timestamps
 **Technologies:** ESP32, Arduino, C++, GSM  
 **Repository:** <a href="https://github.com/DhanvanthN/Salvus-Multi-Zone-Laser-Security-System" style="color: #5C2D91;">github.com/DhanvanthN/Salvus-Multi-Zone-Laser-Security-System</a>
 
+---
+
+### AccessBridge
+
+Automated web accessibility testing and remediation platform for developers — Playwright and axe-core scans, dashboards, comparison reports, and production-safe SSRF-hardened scan mode.
+
+**Technologies:** React, TypeScript, FastAPI, Python, Playwright, PostgreSQL  
+**Repository:** <a href="https://github.com/DhanvanthN/AccessBridge" style="color: #5C2D91;">github.com/DhanvanthN/AccessBridge</a>
+
 ## Technical interests
 
 Software development · Artificial intelligence · Machine learning · Natural language processing · Full-stack development
